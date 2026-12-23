@@ -1,9 +1,26 @@
 # Josu Bernal
 
-**Mathematician and PhD researcher (MSCA scholarship)**<br>
-Applied mathematics · Data science · Artificial intelligence
+**Mathematician and MSCA PhD researcher at Université Libre de Bruxelles and INRAE**<br>
+Foundation models · Spatiotemporal databases · Robot navigation
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Josu_Bernal-0A66C2?style=flat-square)](https://www.linkedin.com/in/josu-bernal-3a229221a/)
+
+## Research
+
+**Adaptive Navigation for Agricultural Robots using Database-Driven Insights**
+
+Agricultural robots usually follow a predefined trajectory that does not adapt to changing field
+conditions. My PhD treats point-to-point planning as a learning problem: using a robot's history of
+past operations to decide how it should reroute. The work covers:
+
+- Data pipelines and spatiotemporal databases for the history of robot operations
+- Learning-based rerouting, including foundation models for trajectories
+- Human-in-the-loop interaction to guide navigation
+
+It is a double degree between Université Libre de Bruxelles (Belgium) and Université Clermont
+Auvergne (France), hosted at the ULB Data Science and Engineering Lab and the INRAE TSCF research
+unit. It is part of GreenFieldData, a Marie Skłodowska-Curie Joint Doctoral Network on data
+management and robotics for sustainable agriculture.
 
 ## Selected projects
 
